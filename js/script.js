@@ -204,7 +204,7 @@
         card.setAttribute('aria-label', `Assistir ${video.title}`);
 
         card.innerHTML = `
-          <div class="relative aspect-reels w-full bg-black overflow-hidden">
+          <div class="relative portfolio-thumbnail w-full bg-black overflow-hidden">
             <video class="card-video w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                    muted
                    loop

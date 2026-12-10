@@ -37,6 +37,16 @@
       aspect-ratio: 9 / 16;
     }
 
+    .portfolio-thumbnail {
+      aspect-ratio: 3 / 4;
+    }
+
+    @media (min-width: 640px) {
+      .portfolio-thumbnail {
+        aspect-ratio: 9 / 16;
+      }
+    }
+
     .aspect-wide-4-3 {
       aspect-ratio: 4 / 3;
     }
