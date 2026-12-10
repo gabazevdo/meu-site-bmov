@@ -1,0 +1,107 @@
+    /* ==========================================================================
+       VARIÁVEIS E ESTILOS PERSONALIZADOS (ESTÉTICA CINEMATOGRÁFICA B.MOV)
+       ========================================================================== */
+    :root {
+      --bg-primary: #0A0A0A;
+      --bg-card: #141414;
+      --border-subtle: #242424;
+      --accent-mustard: #D4A017;
+      --text-main: #F5F5F5;
+      --text-muted: #9CA3AF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Granulação cinematográfica sutil no fundo */
+    .cinema-grain {
+      background-image: radial-gradient(rgba(212, 160, 23, 0.08) 1px, transparent 0);
+      background-size: 32px 32px;
+    }
+
+    /* Container 9:16 rígido para Reels/TikTok */
+    .aspect-reels {
+      aspect-ratio: 9 / 16;
+    }
+
+    .aspect-wide-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    .aspect-wide-16-9 {
+      aspect-ratio: 16 / 9;
+    }
+
+    .wide-modal-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      margin: 0 auto;
+    }
+
+    .wide-modal-frame.aspect-wide-4-3 {
+      aspect-ratio: 4 / 3;
+    }
+
+    @media (max-height: 600px) {
+      .wide-modal-frame {
+        width: auto;
+        height: 78vh;
+      }
+    }
+
+    .wide-portfolio-empty {
+      background-color: rgba(20, 20, 20, 0.72);
+      border: 1px dashed var(--border-subtle);
+    }
+
+    /* Efeito de brilho suave nos cards */
+    .video-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(212, 160, 23, 0.55);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.85), 0 0 20px rgba(212, 160, 23, 0.12);
+    }
+
+    /* Barra de rolagem discreta */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #242424;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4A017;
+    }
+
+    /* Animação do indicador REC */
+    @keyframes pulseRec {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .rec-dot {
+      animation: pulseRec 1.8s infinite ease-in-out;
+    }

@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B.MOV | Fotografia, Captação & Edição </title>
+  <meta name="description" content="Portfólio audiovisual de Biel (B.MOV). Captação cinematográfica, edição dinâmica e produção de Reels de alta retenção." />
+
+  <!-- Tipografia Google Fonts: Space Grotesk (Títulos) + Inter (UI e Textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS para utilitários responsivos e grid -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind.config.js"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-obsidian text-offwhite selection:bg-mustard selection:text-obsidian">
+
+  <!-- ========================================================================
+       1. HEADER FIXO COM BACKDROP BLUR
+       ======================================================================== -->
+  <header class="fixed top-0 left-0 right-0 z-40 bg-obsidian/80 backdrop-blur-md border-b border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      
+      <!-- Logo Minimalista B.MOV -->
+      <a href="#inicio" class="flex items-center gap-2 group focus:outline-none">
+        <span class="font-display text-2xl sm:text-3xl font-bold tracking-tight text-offwhite">
+          B<span class="text-mustard">.</span>MOV
+        </span>
+        <span class="hidden sm:inline-block text-[11px] uppercase tracking-[0.2em] text-muted border-l border-slateborder pl-2.5">
+          Audiovisual
+        </span>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="#inicio" class="hover:text-offwhite transition-colors">Showreel</a>
+        <a href="#portfolio" class="hover:text-offwhite transition-colors">Portfólio</a>
+        <!-- <a href="#portfolio-horizontal" class="hover:text-offwhite transition-colors">Portfólio 4:3 / 16:9</a> -->
+        <a href="#pacotes" class="hover:text-offwhite transition-colors">Pacotes</a>
+        <a href="#sobre" class="hover:text-offwhite transition-colors">Sobre</a>
+      </nav>
+
+      <!-- Botões de Ação Header -->
+      <div class="flex items-center gap-3">
+        <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Vi%20seu%20portf%C3%B3lio%20B.MOV%20e%20gostaria%20de%20um%20or%C3%A7amento%20para%20capta%C3%A7%C3%A3o%20de%20v%C3%ADdeos."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 bg-mustard hover:bg-mustardhover text-obsidian font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-all shadow-lg shadow-mustard/10">
+          <span>Orçamento</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H8M17 7V16" />
+          </svg>
+        </a>
+
+        <!-- Botão Menu Mobile -->
+        <button id="mobileMenuBtn"
+                aria-label="Abrir menu"
+                class="md:hidden p-2.5 rounded-xl bg-graphite border border-slateborder text-offwhite hover:border-mustard transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-graphite border-b border-slateborder px-4 pt-3 pb-5 space-y-2">
+      <a href="#inicio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-offwhite hover:bg-obsidian">Showreel</a>
+      <a href="#portfolio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-offwhite hover:bg-obsidian">Portfólio 9:16</a>
+      <a href="#portfolio-horizontal" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-offwhite hover:bg-obsidian">Portfólio 4:3 / 16:9</a>
+      <a href="#pacotes" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-offwhite hover:bg-obsidian">Pacotes & Serviços</a>
+      <a href="#sobre" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-offwhite hover:bg-obsidian">Sobre o Biel</a>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       2. HERO SECTION + SHOWREEL VERTICAL 9:16 EM DESTAQUE
+       ======================================================================== -->
+  <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 cinema-grain border-b border-slateborder">
+    <!-- Luz ambiente radial sutil -->
+    <div class="pointer-events-none absolute top-20 left-1/2 -translate-x-1/2 w-[520px] h-[520px] bg-mustard/10 blur-[140px] rounded-full"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Coluna de Texto (7 colunas no desktop) -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-graphite border border-slateborder text-xs font-medium text-muted">
+            <span class="w-2 h-2 rounded-full bg-red-500 rec-dot"></span>
+            <span>CAPTAÇÃO 4K</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08] text-offwhite">
+            Vídeos que  <span class="text-mustard">prendem a atenção</span>.
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Sou o <strong class="text-offwhite font-medium">Gabriel Azevedo</strong>. Faço captação, fotografia e edição de acordo com seu nicho e gosto.
+          </p>
+
+          <!-- CTAs Principais -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#portfolio"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-mustard hover:bg-mustardhover text-obsidian font-semibold px-7 py-4 rounded-xl transition-all shadow-xl shadow-mustard/15">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+              <span>Explorar Trabalhos</span>
+            </a>
+
+            <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Quero%20conversar%20sobre%20grava%C3%A7%C3%A3o%20de%20Reels%20para%20o%20meu%20projeto."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-graphite hover:bg-slateborder text-offwhite border border-slateborder font-medium px-7 py-4 rounded-xl transition-all">
+              <span>Solicitar Orçamento</span>
+            </a>
+          </div>
+
+          <!-- Métricas / Credenciais rápidas -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slateborder/80 max-w-lg mx-auto lg:mx-0">
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-mustard">4:3/16:9</p>
+              <p class="text-xs text-muted mt-0.5">Youtube e videos longos</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-offwhite">9:16</p>
+              <p class="text-xs text-muted mt-0.5">Social Mobile curtos</p>
+            </div>
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-mustard">24/30fps</p>
+              <p class="text-xs text-muted mt-0.5">Fluidez & aspecto Cinema</p>
+            </div>
+            <!--
+            <div>
+              <p class="font-display text-2xl sm:text-3xl font-bold text-offwhite">SP</p>
+              <p class="text-xs text-muted mt-0.5">Grande São Paulo</p>
+            </div>
+            -->
+          </div>
+        </div>
+
+        <!-- Coluna Player Showreel 9:16 (5 colunas no desktop) -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-[310px] sm:max-w-[340px]">
+            <!-- Moldura estilizada de monitor de câmera / smartphone -->
+            <div class="rounded-[2rem] p-2.5 bg-graphite border border-slateborder shadow-2xl relative">
+              
+              <!-- Overlay técnico estilo visor de câmera -->
+              <div class="relative aspect-reels w-full rounded-[1.5rem] overflow-hidden bg-black group">
+                <video id="heroShowreelVideo"
+                       class="w-full h-full object-cover"
+                       autoplay
+                       muted
+                       loop
+                       playsinline
+                       poster="https://placehold.co/720x1280/141414/D4A017?text=B.MOV+SHOWREEL+9:16">
+                  <!-- Substitua pelo seu arquivo local ex: videos/showreel.mp4 -->
+                  <source src="/videos/Sophie.MP4" type="video/mp4" />
+                  <!-- Fallback funcional para visualização imediata -->
+                  <source src="https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4" type="video/mp4" />
+                </video>
+
+                <!-- Gradiente sutil superior e inferior -->
+                <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black/80 pointer-events-none"></div>
+
+                <!-- HUD superior estilo viewfinder -->
+                <div class="absolute top-4 left-4 right-4 flex items-center justify-between text-[11px] font-mono text-offwhite/90 pointer-events-none">
+                  <span class="flex items-center gap-1.5 bg-black/50 backdrop-blur-sm px-2.5 py-1 rounded-md">
+                    <span class="w-2 h-2 rounded-full bg-mustard rec-dot"></span>
+                    SHOWREEL 2026
+                  </span>
+                  <span class="bg-black/50 backdrop-blur-sm px-2 py-1 rounded-md">4K • 9:16</span>
+                </div>
+
+                <!-- Controles inferiores do Showreel -->
+                <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2">
+                  <div>
+                    <p class="text-xs font-semibold text-offwhite">Captação & Edição</p>
+                    <p class="text-[11px] text-muted">B.MOV Studio Reel</p>
+                  </div>
+                  <button id="toggleHeroMute"
+                          type="button"
+                          class="px-3 py-1.5 rounded-xl bg-black/70 hover:bg-mustard hover:text-obsidian text-offwhite border border-white/15 text-xs font-medium backdrop-blur-md transition-colors">
+                    Ativar Som
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Badge flutuante lateral -->
+            <div class="hidden sm:flex items-center gap-3 absolute -left-10 bottom-12 bg-graphite/95 backdrop-blur-md border border-slateborder px-4 py-3 rounded-2xl shadow-xl">
+              <div class="w-9 h-9 rounded-xl bg-mustard/15 text-mustard flex items-center justify-center font-bold">
+                ▶
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-offwhite">Pronto para Reels</p>
+                <p class="text-[11px] text-muted">Cortes dinâmicos & Color Grading</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. PORTFÓLIO DE VÍDEOS 9:16
+       ======================================================================== -->
+  <section id="portfolio" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Cabeçalho da Seção -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-mustard">Trabalhos Selecionados</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-offwhite mt-2">Portfólio Vertical 9:16</h2>
+          <p class="text-sm sm:text-base text-muted mt-2 max-w-xl">
+            Passe o mouse (ou toque) para pré-visualizar. Clique em qualquer vídeo para abrir o player vertical em tela cheia com áudio.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Barra de Filtros por Categoria -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-8 border-b border-slateborder mb-10">
+        <div id="categoryFilters" class="flex flex-wrap items-center gap-2">
+          <button data-filter="todos" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-mustard text-obsidian transition-all">
+            Todos os Projetos
+          </button>
+          <button data-filter="Telecom" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-graphite text-muted hover:text-offwhite border border-slateborder transition-all">
+            Telecom
+          </button>
+          <button data-filter="Madereira" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-graphite text-muted hover:text-offwhite border border-slateborder transition-all">
+            Madeireira
+          </button>
+          <button data-filter="piscinas" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-graphite text-muted hover:text-offwhite border border-slateborder transition-all">
+            Piscinas
+          </button>
+        </div>
+
+        <p id="videoCounter" class="text-xs text-muted font-mono">
+          Exibindo 0 vídeos
+        </p>
+      </div>
+
+      <!-- Grid Responsivo 9:16 (1 col mobile pequeno, 2 cols mobile/tablet, 4 cols desktop) -->
+      <div id="portfolioGrid" class="grid grid-cols-1 xs:grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 sm:gap-6">
+        <!-- Os cards 9:16 são renderizados dinamicamente via JavaScript -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. PORTFÓLIO DE VÍDEOS 4:3 E 16:9
+       ======================================================================== -->
+  <section id="portfolio-horizontal" class="py-20 sm:py-28 bg-graphite/30 border-y border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-mustard">Outros formatos</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-offwhite mt-2">Portfólio de Vídeos 4:3 e 16:9</h2>
+          <p class="text-sm sm:text-base text-muted mt-2 max-w-2xl">
+            Trabalhos publicados no YouTube para apresentações, eventos e telas widescreen.
+          </p>
+        </div>
+      </div>
+
+      <p id="widePortfolioStatus" class="text-xs text-muted mb-8" aria-live="polite">
+        Os vídeos são carregados diretamente do YouTube.
+      </p>
+
+      <div class="space-y-12">
+        <section aria-labelledby="portfolio43Title">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="px-2.5 py-1 rounded-lg bg-mustard/15 text-mustard text-xs font-mono font-semibold">4:3</span>
+            <div>
+              <h3 id="portfolio43Title" class="text-xl sm:text-2xl font-bold text-offwhite">Vídeos 4:3</h3>
+              <p class="text-xs sm:text-sm text-muted mt-1">Projetos em formato clássico, ideais para apresentações e telas específicas.</p>
+            </div>
+          </div>
+          <div id="portfolioGrid43" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+        </section>
+
+        <section aria-labelledby="portfolio169Title">
+          <div class="flex items-center gap-3 mb-5">
+            <span class="px-2.5 py-1 rounded-lg bg-mustard/15 text-mustard text-xs font-mono font-semibold">16:9</span>
+            <div>
+              <h3 id="portfolio169Title" class="text-xl sm:text-2xl font-bold text-offwhite">Vídeos 16:9</h3>
+              <p class="text-xs sm:text-sm text-muted mt-1">Produções widescreen para YouTube, eventos e conteúdos cinematográficos.</p>
+            </div>
+          </div>
+          <div id="portfolioGrid169" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. PACOTES & SERVIÇOS (START, PRO, PREMIUM)
+       ======================================================================== -->
+  <section id="pacotes" class="py-20 sm:py-28 bg-graphite/40 border-y border-slateborder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-mustard">Formatos de Produção</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-offwhite mt-2">Pacotes de Captação & Reels</h2>
+        <p class="text-sm sm:text-base text-muted mt-3">
+          Estruturas pensadas para manter constância nas redes sociais ou cobrir momentos estratégicos da sua marca.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 items-stretch">
+        
+        <!-- Pacote START -->
+        <div class="bg-graphite border border-slateborder rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono uppercase tracking-widest text-muted">Pacote 01</span>
+              <span class="px-2.5 py-1 rounded-lg bg-obsidian text-xs text-muted border border-slateborder">Pontual</span>
+            </div>
+            <h3 class="text-2xl font-bold text-offwhite mt-3">START</h3>
+            <p class="text-sm text-muted mt-2">Ideal para posicionamento rápido, lançamento pontual ou teste de formato vertical.</p>
+
+            <ul class="mt-6 space-y-3 text-sm text-offwhite/90 border-t border-slateborder pt-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Até 2 horas de captação presencial</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span><strong>3 Reels editados (9:16)</strong> com cortes dinâmicos</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Tratamento de cor e trilha sonora sincronizada</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Entrega em alta definição (1080x1920 60fps)</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Tenho%20interesse%20no%20pacote%20START%20de%20v%C3%ADdeos%209:16."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center py-3.5 px-5 rounded-xl bg-obsidian hover:bg-slateborder border border-slateborder text-sm font-semibold text-offwhite transition-colors">
+            Consultar Pacote START
+          </a>
+        </div>
+
+        <!-- Pacote PRO (Destaque Mostarda) -->
+        <div class="bg-graphite border-2 border-mustard rounded-2xl p-7 flex flex-col justify-between relative shadow-2xl shadow-mustard/10">
+          <div class="absolute -top-3.5 right-6 bg-mustard text-obsidian text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+            Mais Escolhido
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono uppercase tracking-widest text-mustard">Pacote 02</span>
+              <span class="px-2.5 py-1 rounded-lg bg-mustard/15 text-xs text-mustard font-medium">Alta Retenção</span>
+            </div>
+            <h3 class="text-2xl font-bold text-offwhite mt-3">PRO</h3>
+            <p class="text-sm text-muted mt-2">Para marcas e profissionais que buscam autoridade visual e constância mensal.</p>
+
+            <ul class="mt-6 space-y-3 text-sm text-offwhite border-t border-slateborder pt-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Até 4 horas de captação com direção de cena</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span><strong>6 Reels editados (9:16)</strong> com ganchos visuais</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Sound design, legendas dinâmicas e color grading</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>1 rodada de ajustes inclusa por vídeo</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Quero%20saber%20mais%20sobre%20o%20pacote%20PRO%20de%20Reels."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center py-3.5 px-5 rounded-xl bg-mustard hover:bg-mustardhover text-sm font-bold text-obsidian transition-colors">
+            Solicitar Pacote PRO
+          </a>
+        </div>
+
+        <!-- Pacote PREMIUM -->
+        <div class="bg-graphite border border-slateborder rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-mono uppercase tracking-widest text-muted">Pacote 03</span>
+              <span class="px-2.5 py-1 rounded-lg bg-obsidian text-xs text-muted border border-slateborder">Completo</span>
+            </div>
+            <h3 class="text-2xl font-bold text-offwhite mt-3">PREMIUM</h3>
+            <p class="text-sm text-muted mt-2">Cobertura completa de eventos, campanhas ou banco robusto de conteúdo mensal.</p>
+
+            <ul class="mt-6 space-y-3 text-sm text-offwhite/90 border-t border-slateborder pt-6">
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Diária completa de captação + áudio dedicado</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span><strong>10 Reels editados (9:16)</strong> + Aftermovie</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Entrega prioritária de 1 vídeo teaser em 24h</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-mustard font-bold">✓</span>
+                <span>Banco de takes brutos organizados</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20o%20pacote%20PREMIUM."
+             target="_blank"
+             rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center py-3.5 px-5 rounded-xl bg-obsidian hover:bg-slateborder border border-slateborder text-sm font-semibold text-offwhite transition-colors">
+            Consultar Pacote PREMIUM
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       6. SOBRE O FILMMAKER (B.MOV)
+       ======================================================================== -->
+  <section id="sobre" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-graphite border border-slateborder rounded-3xl p-8 sm:p-12 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <div class="lg:col-span-5">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-obsidian border border-slateborder relative">
+            <img src="imgs/itsme.jpg"
+                 alt="Biel - Filmmaker B.MOV"
+                 class="w-full h-full object-cover" />
+            <div class="absolute bottom-4 left-4 right-4 bg-obsidian/85 backdrop-blur-md border border-slateborder p-3.5 rounded-xl">
+              <p class="font-display font-bold text-sm text-offwhite">Biel • B.MOV</p>
+              <p class="text-xs text-muted">Fotografia, Filmagem & Edição</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-6">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-mustard">Sobre o Projeto</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-offwhite leading-tight">
+            Movimento, luz e ritmo pensados para a tela que está na mão do seu cliente.
+          </h2>
+          <p class="text-muted text-sm sm:text-base leading-relaxed">
+            O <strong class="text-offwhite">B.MOV</strong> nasceu com o propósito de unir estética cinematográfica à velocidade exigida pelas plataformas verticais. Não basta apenas apertar o REC: cada enquadramento, movimento de câmera e corte na edição é planejado para contar uma história clara e prender quem assiste.
+          </p>
+          <p class="text-muted text-sm sm:text-base leading-relaxed">
+            Atendendo empresas, eventos, casamentos e criadores na Grande São Paulo, entrego material pronto para publicar — com identidade visual forte, áudio limpo e acabamento profissional.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-obsidian border border-slateborder">
+              <p class="text-sm font-semibold text-offwhite">Direção & Captação Ágil</p>
+              <p class="text-xs text-muted mt-1">Condução leve durante a gravação para extrair naturalidade sem travar sua rotina.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-obsidian border border-slateborder">
+              <p class="text-sm font-semibold text-offwhite">Pós-Produção Estratégica</p>
+              <p class="text-xs text-muted mt-1">Color grading cinematográfico, sound design e ritmo preciso no corte.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. FOOTER & BOTÃO FLUTUANTE WHATSAPP
+       ======================================================================== -->
+  <footer class="border-t border-slateborder py-12 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="text-center sm:text-left">
+        <span class="font-display text-2xl font-bold text-offwhite">
+          B<span class="text-mustard">.</span>MOV
+        </span>
+        <p class="text-xs text-muted mt-1">Fotografia, filmagem e edição • Grande São Paulo</p>
+      </div>
+
+      <div class="flex items-center gap-6 text-sm text-muted">
+        <a href="https://instagram.com/mov.biel" target="_blank" rel="noopener noreferrer" class="hover:text-mustard transition-colors">
+          @mov.biel
+        </a>
+        <a href="#portfolio" class="hover:text-offwhite transition-colors">Portfólio</a>
+        <a href="#pacotes" class="hover:text-offwhite transition-colors">Pacotes</a>
+      </div>
+
+      <p class="text-xs text-muted">
+        © 2026 B.MOV. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a href="https://wa.me/5511992359072?text=Ol%C3%A1%20Biel!%20Vi%20seu%20portf%C3%B3lio%20B.MOV%20e%20gostaria%20de%20conversar."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Falar no WhatsApp"
+     class="fixed bottom-5 right-5 z-40 flex items-center gap-2.5 bg-mustard hover:bg-mustardhover text-obsidian font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-black/80 transition-transform hover:scale-105">
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+    <span class="hidden sm:inline text-xs">WhatsApp</span>
+  </a>
+
+  <!-- Player para vídeos 4:3 e 16:9 -->
+  <div id="wideVideoModal"
+       class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-lg flex items-center justify-center p-4"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="wideModalTitle">
+    <button id="closeWideModalBtn"
+            type="button"
+            aria-label="Fechar player"
+            class="absolute top-4 right-4 sm:top-6 sm:right-6 z-10 w-11 h-11 rounded-full bg-graphite hover:bg-mustard hover:text-obsidian text-offwhite border border-slateborder flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+    <div class="w-full max-w-5xl">
+      <div id="wideModalFrame" class="wide-modal-frame aspect-wide-16-9">
+        <iframe id="wideModalYoutubeFrame"
+                class="w-full h-full rounded-2xl bg-black border border-slateborder shadow-2xl"
+                title="Player de vídeo do YouTube"
+                src="about:blank"
+                allow="autoplay; encrypted-media; picture-in-picture"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
+      <div class="mt-3 px-1">
+        <span id="wideModalFormat" class="text-[11px] font-mono uppercase tracking-wider text-mustard"></span>
+        <h3 id="wideModalTitle" class="text-sm sm:text-base font-bold text-offwhite"></h3>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       7. LIGHTBOX / PLAYER FULLSCREEN VERTICAL 9:16
+       ======================================================================== -->
+  <div id="videoModal"
+       class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-lg flex items-center justify-center p-4"
+       role="dialog"
+       aria-modal="true">
+    
+    <!-- Botão Fechar -->
+    <button id="closeModalBtn"
+            type="button"
+            aria-label="Fechar player"
+            class="absolute top-4 right-4 sm:top-6 sm:right-6 z-50 w-11 h-11 rounded-full bg-graphite hover:bg-mustard hover:text-obsidian text-offwhite border border-slateborder flex items-center justify-center transition-colors">
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+
+    <!-- Navegação Anterior -->
+    <button id="prevVideoBtn"
+            type="button"
+            aria-label="Vídeo anterior"
+            class="hidden sm:flex absolute left-6 z-50 w-12 h-12 rounded-full bg-graphite/90 hover:bg-mustard hover:text-obsidian text-offwhite border border-slateborder items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+
+    <!-- Container Central 9:16 Responsivo à Altura da Tela -->
+    <div class="relative flex flex-col items-center max-w-full">
+      <div class="relative aspect-reels h-[74vh] sm:h-[80vh] max-h-[820px] rounded-2xl overflow-hidden bg-black border border-slateborder shadow-2xl">
+        <video id="modalVideoPlayer"
+               class="w-full h-full object-contain bg-black"
+               controls
+               playsinline>
+        </video>
+      </div>
+
+      <!-- Informações abaixo do vídeo no modal -->
+      <div class="mt-3 flex items-center justify-between w-full gap-4 px-1">
+        <div>
+          <span id="modalCategory" class="text-[11px] font-mono uppercase tracking-wider text-mustard">Categoria</span>
+          <h3 id="modalTitle" class="text-sm sm:text-base font-bold text-offwhite">Título do Vídeo</h3>
+        </div>
+
+        <!-- Botões Prev/Next para Mobile -->
+        <div class="flex sm:hidden items-center gap-2">
+          <button id="prevVideoMobileBtn" type="button" class="p-2.5 rounded-xl bg-graphite border border-slateborder text-offwhite">◀</button>
+          <button id="nextVideoMobileBtn" type="button" class="p-2.5 rounded-xl bg-graphite border border-slateborder text-offwhite">▶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navegação Próximo -->
+    <button id="nextVideoBtn"
+            type="button"
+            aria-label="Próximo vídeo"
+            class="hidden sm:flex absolute right-6 z-50 w-12 h-12 rounded-full bg-graphite/90 hover:bg-mustard hover:text-obsidian text-offwhite border border-slateborder items-center justify-center transition-colors">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
