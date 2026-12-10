@@ -44,7 +44,7 @@ Edite `CONFIG_PORTFOLIO`. Os arquivos locais ficam dentro de `videos/`; informe 
   category: 'Telecom',
   categoryLabel: 'Comercial',
   duration: '0:30',
-  src: '/videos/telecom/projeto.mp4',
+  src: 'videos/telecom/projeto.mp4',
   fallbackSrc: 'https://exemplo.com/video-de-fallback.mp4'
 }
 ```

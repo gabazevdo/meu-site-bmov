@@ -18,7 +18,7 @@
         category: 'wellness',
         categoryLabel: 'Beleza & Wellness',
         duration: '1:19',
-        src: '/videos/montoril/4k-para caption.mp4',
+        src: 'videos/montoril/4k-para caption.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },{
         id: 2,
@@ -26,7 +26,7 @@
         category: 'wellness',
         categoryLabel: 'Beleza & Wellness',
         duration: '1:46',
-        src: '/videos/montoril/react-video-instagram-platisma.mp4',
+        src: 'videos/montoril/react-video-instagram-platisma.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },{
         id: 3,
@@ -34,7 +34,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:21',
-        src: '/videos/GM/gm-01.mp4',
+        src: 'videos/GM/gm-01.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },
       {
@@ -43,7 +43,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:35',
-        src: '/videos/GM/gm-03.mp4',
+        src: 'videos/GM/gm-03.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-dj-playing-music-at-a-nightclub-43435-large.mp4'
       },
       {
@@ -52,7 +52,7 @@
         category: 'Madereira',
         categoryLabel: 'Madereira',
         duration: '0:28',
-        src: '/videos/chapa/cf-03.mp4',
+        src: 'videos/chapa/cf-03.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-boxer-training-with-a-punching-bag-43528-large.mp4'
       },
       {
@@ -61,7 +61,7 @@
         category: 'Madereira',
         categoryLabel: 'Madereira',
         duration: '0:39',
-        src: '/videos/chapa/cf-01.mp4',
+        src: 'videos/chapa/cf-01.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-walking-together-on-the-beach-42685-large.mp4'
       },
       {
@@ -70,7 +70,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:26',
-        src: '/videos/easy/ec-01.mp4',
+        src: 'videos/easy/ec-01.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-boxer-training-with-a-punching-bag-43528-large.mp4'
       },
       {
@@ -79,7 +79,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:42',
-        src: '/videos/easy/ec-02.mp4',
+        src: 'videos/easy/ec-02.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-walking-together-on-the-beach-42685-large.mp4'
       },
       {
@@ -88,7 +88,7 @@
         category: 'piscinas',
         categoryLabel: 'Piscinas',
         duration: '0:16',
-        src: '/videos/mega/ma-01.mp4',
+        src: 'videos/mega/ma-01.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-camera-lens-34489-large.mp4'
       },
       {
@@ -97,7 +97,7 @@
         category: 'piscinas',
         categoryLabel: 'Piscinas',
         duration: '0:21',
-        src: '/videos/mega/ma-03.mp4',
+        src: 'videos/mega/ma-03.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-dish-in-a-restaurant-kitchen-43474-large.mp4'
       },
       {
@@ -106,7 +106,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:30',
-        src: '/videos/t4t/tn-04.mp4',
+        src: 'videos/t4t/tn-04.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-businessman-walking-in-a-modern-building-42742-large.mp4'
       },
       {
@@ -115,7 +115,7 @@
         category: 'Telecom',
         categoryLabel: 'Telecom',
         duration: '0:34',
-        src: '/videos/t4t/tn-02.mp4',
+        src: 'videos/t4t/tn-02.mp4',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-neon-lights-in-a-city-at-night-42677-large.mp4'
       }
     ];
