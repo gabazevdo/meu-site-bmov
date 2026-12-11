@@ -5,8 +5,8 @@
      * Como usar:
      * 1. Crie uma pasta chamada "videos" no mesmo diretório deste arquivo index.html.
      * 2. Coloque seus arquivos .mp4 verticais (9:16) lá dentro (ex: video1.mp4).
-     * 3. Edite a lista abaixo com o título, categoria ('comercial', 'eventos' ou 'dinamicos')
-     *    e o caminho do arquivo em "src".
+     * 3. Edite a lista abaixo com o título, categoria, caminho do vídeo em "src"
+     *    e o caminho da capa WebP em "poster".
      *
      * Obs: Os links "fallbackSrc" abaixo são apenas vídeos de demonstração online
      * para você visualizar o layout funcionando antes de colocar seus arquivos locais.
@@ -19,6 +19,7 @@
         categoryLabel: 'Beleza & Wellness',
         duration: '1:19',
         src: 'videos/montoril/4k-para caption.mp4',
+        poster: 'imgs/video-covers/riviera-montoril.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },{
         id: 2,
@@ -27,6 +28,7 @@
         categoryLabel: 'Beleza & Wellness',
         duration: '1:46',
         src: 'videos/montoril/react-video-instagram-platisma.mp4',
+        poster: 'imgs/video-covers/algo-me-chama-atencao.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },{
         id: 3,
@@ -35,6 +37,7 @@
         categoryLabel: 'Telecom',
         duration: '0:21',
         src: 'videos/GM/gm-01.mp4',
+        poster: 'imgs/video-covers/gm-01.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-man-filming-with-a-professional-camera-34487-large.mp4'
       },
       {
@@ -44,6 +47,7 @@
         categoryLabel: 'Telecom',
         duration: '0:35',
         src: 'videos/GM/gm-03.mp4',
+        poster: 'imgs/video-covers/gm-03.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-dj-playing-music-at-a-nightclub-43435-large.mp4'
       },
       {
@@ -53,6 +57,7 @@
         categoryLabel: 'Madereira',
         duration: '0:28',
         src: 'videos/chapa/cf-03.mp4',
+        poster: 'imgs/video-covers/cf-03.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-boxer-training-with-a-punching-bag-43528-large.mp4'
       },
       {
@@ -62,6 +67,7 @@
         categoryLabel: 'Madereira',
         duration: '0:39',
         src: 'videos/chapa/cf-01.mp4',
+        poster: 'imgs/video-covers/cf-01.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-walking-together-on-the-beach-42685-large.mp4'
       },
       {
@@ -71,6 +77,7 @@
         categoryLabel: 'Telecom',
         duration: '0:26',
         src: 'videos/easy/ec-01.mp4',
+        poster: 'imgs/video-covers/easy-connection-ec-01.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-boxer-training-with-a-punching-bag-43528-large.mp4'
       },
       {
@@ -80,6 +87,7 @@
         categoryLabel: 'Telecom',
         duration: '0:42',
         src: 'videos/easy/ec-02.mp4',
+        poster: 'imgs/video-covers/easy-connection-ec-02.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-bride-and-groom-walking-together-on-the-beach-42685-large.mp4'
       },
       {
@@ -89,6 +97,7 @@
         categoryLabel: 'Piscinas',
         duration: '0:16',
         src: 'videos/mega/ma-01.mp4',
+        poster: 'imgs/video-covers/mega-azul-ma-01.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-close-up-of-a-camera-lens-34489-large.mp4'
       },
       {
@@ -98,6 +107,7 @@
         categoryLabel: 'Piscinas',
         duration: '0:21',
         src: 'videos/mega/ma-03.mp4',
+        poster: 'imgs/video-covers/mega-azul-ma-03.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-dish-in-a-restaurant-kitchen-43474-large.mp4'
       },
       {
@@ -107,6 +117,7 @@
         categoryLabel: 'Telecom',
         duration: '0:30',
         src: 'videos/t4t/tn-04.mp4',
+        poster: 'imgs/video-covers/t4t-tn-04.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-businessman-walking-in-a-modern-building-42742-large.mp4'
       },
       {
@@ -116,6 +127,7 @@
         categoryLabel: 'Telecom',
         duration: '0:34',
         src: 'videos/t4t/tn-02.mp4',
+        poster: 'imgs/video-covers/t4t-tn-02.webp',
         fallbackSrc: 'https://assets.mixkit.co/videos/preview/mixkit-neon-lights-in-a-city-at-night-42677-large.mp4'
       }
     ];
@@ -179,6 +191,7 @@
      * Renderiza os cards de vídeo 9:16 no grid
      */
     function renderPortfolio() {
+      const supportsHoverPreview = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
       filteredVideos = currentFilter === 'todos'
         ? activeVideos
         : activeVideos.filter(item => item.category === currentFilter);
@@ -205,14 +218,21 @@
 
         card.innerHTML = `
           <div class="relative portfolio-thumbnail w-full bg-black overflow-hidden">
-            <video class="card-video w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                   muted
-                   loop
-                   playsinline
-                   preload="metadata">
-              <source src="${video.src}" type="video/mp4" />
-              ${video.fallbackSrc ? `<source src="${video.fallbackSrc}" type="video/mp4" />` : ''}
-            </video>
+            ${supportsHoverPreview
+              ? `<video class="card-video w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                       poster="${video.poster}"
+                       muted
+                       loop
+                       playsinline
+                       preload="none">
+                   <source src="${video.src}" type="video/mp4" />
+                   ${video.fallbackSrc ? `<source src="${video.fallbackSrc}" type="video/mp4" />` : ''}
+                 </video>`
+              : `<img class="w-full h-full object-cover"
+                      src="${video.poster}"
+                      alt=""
+                      loading="lazy"
+                      decoding="async" />`}
 
             <!-- Gradiente escuro para leitura do texto -->
             <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/15 to-black/30 pointer-events-none"></div>
@@ -248,24 +268,25 @@
           </div>
         `;
 
-        // Preview mudo ao passar o mouse (Desktop)
-        const videoEl = card.querySelector('.card-video');
+        if (supportsHoverPreview) {
+          const videoEl = card.querySelector('.card-video');
 
-        // Fallback automático se o arquivo local "videos/videoX.mp4" ainda não existir na pasta
-        videoEl.addEventListener('error', () => {
-          if (video.fallbackSrc && videoEl.src !== video.fallbackSrc) {
-            videoEl.src = video.fallbackSrc;
-          }
-        }, true);
+          // Fallback automático se o arquivo local "videos/videoX.mp4" ainda não existir na pasta
+          videoEl.addEventListener('error', () => {
+            if (video.fallbackSrc && videoEl.src !== video.fallbackSrc) {
+              videoEl.src = video.fallbackSrc;
+            }
+          }, true);
 
-        card.addEventListener('mouseenter', () => {
-          videoEl.play().catch(() => {});
-        });
+          card.addEventListener('mouseenter', () => {
+            videoEl.play().catch(() => {});
+          });
 
-        card.addEventListener('mouseleave', () => {
-          videoEl.pause();
-          videoEl.currentTime = 0;
-        });
+          card.addEventListener('mouseleave', () => {
+            videoEl.pause();
+            videoEl.currentTime = 0;
+          });
+        }
 
         // Abrir player fullscreen ao clicar ou pressionar Enter
         card.addEventListener('click', () => openVideoModal(index));
