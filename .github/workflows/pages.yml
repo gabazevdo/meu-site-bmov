@@ -2,7 +2,7 @@ name: Deploy static site to GitHub Pages
 
 on:
   push:
-    branches: [main]
+    branches: [main, feature/mobile-webp-covers]
   workflow_dispatch:
 
 permissions:
@@ -21,10 +21,44 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout production site
         uses: actions/checkout@v4
         with:
+          ref: main
+          path: production
           lfs: true
+
+      - name: Checkout preview branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/mobile-webp-covers
+          path: preview
+          lfs: false
+
+      - name: Assemble production and preview sites
+        run: |
+          mkdir -p _site/previews/feature-mobile-webp-covers
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='.DS_Store' production/ _site/
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='videos/' --exclude='.DS_Store' preview/ _site/previews/feature-mobile-webp-covers/
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          preview = Path("_site/previews/feature-mobile-webp-covers")
+          for relative_path in ("index.html", "js/script.js"):
+              path = preview / relative_path
+              content = path.read_text(encoding="utf-8")
+              content = re.sub(r"(?<=src: ')videos/", "../../videos/", content)
+              content = re.sub(r'(?<=src=")videos/', "../../videos/", content)
+              path.write_text(content, encoding="utf-8")
+
+          if not (preview / "index.html").is_file():
+              raise SystemExit("Preview index.html was not assembled")
+          if not Path("_site/videos/Sophie.mp4").is_file():
+              raise SystemExit("Production videos are missing from the site root")
+          if len(list((preview / "imgs/video-covers").glob("*.webp"))) != 12:
+              raise SystemExit("Preview WebP covers are incomplete")
+          PY
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -34,7 +68,7 @@ jobs:
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
